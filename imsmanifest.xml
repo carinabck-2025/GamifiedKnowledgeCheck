@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6fbiHHqsXj7_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Gamified Knowledge Check</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Gamified_Knowledge_Check_ORG">
+    <organization identifier="Gamified_Knowledge_Check_ORG">
+      <title>Gamified Knowledge Check</title>
+      <item identifier="Appliances_Cook_and_Bake_TechXpert_SCO" isvisible="true" identifierref="__6fbiHHqsXj7_course_id_RES">
+        <title>Gamified Knowledge Check</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6fbiHHqsXj7_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="story_content/video_6r8ZT2m1fYo_5_48_720x406.mp4" />
+      <file href="mobile/poster_5w2FvFALttZ_video_6r8ZT2m1fYo_5_48_720x406.jpg" />
+      <file href="mobile/6E4eR1pgkCf_80_P_0_212_2048_1152.jpg" />
+      <file href="story_content/video_5kiFB29jzmN_5_48_516x290.mp4" />
+      <file href="mobile/poster_699EgaI51ry_video_5kiFB29jzmN_5_48_516x290.jpg" />
+      <file href="mobile/5dOtBsT6Rqf.png" />
+      <file href="mobile/5ikIwrkeIft.png" />
+      <file href="story_content/6fzXYKnt3i2_44100_48_0.mp3" />
+      <file href="mobile/poster_6nfjK8d3eva_video_5kiFB29jzmN_5_48_516x290.jpg" />
+      <file href="mobile/5Z5JlWEG3hh.png" />
+      <file href="story_content/5mh25ptVITU_44100_48_0.mp3" />
+      <file href="story_content/video_6C0amwKK9N6_5_48_300x300.mp4" />
+      <file href="mobile/poster_5tkhthOzs3E_video_6C0amwKK9N6_5_48_300x300.jpg" />
+      <file href="mobile/poster_5o4awGz3ofo_video_5kiFB29jzmN_5_48_516x290.jpg" />
+      <file href="mobile/poster_5ukrxOfy8bl_video_6C0amwKK9N6_5_48_300x300.jpg" />
+      <file href="story_content/5afdKojGvN0_44100_48_0.mp3" />
+      <file href="mobile/5uZE309NsGA.png" />
+      <file href="story_content/6m6XwKsra6T_44100_48_0.mp3" />
+      <file href="story_content/6GbS2hklgGh_44100_48_0.mp3" />
+      <file href="story_content/6raZHgl5ioW_44100_48_0.mp3" />
+      <file href="story_content/6nQehdrhCaj_44100_48_0.mp3" />
+      <file href="story_content/6eyesnaFhvd_44100_48_0.mp3" />
+      <file href="story_content/6cw2tddbwuF_44100_48_0.mp3" />
+      <file href="story_content/5yyPYgEfAOH_44100_48_0.mp3" />
+      <file href="story_content/5ms1JPgB3MT_44100_48_0.mp3" />
+      <file href="story_content/5vFxewHSrXL_44100_48_0.mp3" />
+      <file href="story_content/6GFeLt6roI7_44100_48_0.mp3" />
+      <file href="story_content/6G4gOH6IMSm_44100_48_0.mp3" />
+      <file href="story_content/6ScAqi1L0sw_44100_48_0.mp3" />
+      <file href="story_content/5sqMSHEyKh0_44100_48_0.mp3" />
+      <file href="story_content/6Ql8UYwvfum_44100_48_0.mp3" />
+      <file href="story_content/5vJp42jaeIM_44100_48_0.mp3" />
+      <file href="story_content/video_6QuFFaz9L31_5_48_316x406.mp4" />
+      <file href="mobile/poster_5iV0VKBpxXw_video_6QuFFaz9L31_5_48_316x406.jpg" />
+      <file href="story_content/video_6lR3gpczwyn_5_48_316x406.mp4" />
+      <file href="mobile/poster_6DvE780gjvW_video_6lR3gpczwyn_5_48_316x406.jpg" />
+      <file href="story_content/5YJTjVZA1A5_44100_48_0.mp3" />
+      <file href="story_content/5aljaDvCy0C_44100_48_0.mp3" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="mobile/txt__default_Hover_5db6oxNpAxh.png" />
+      <file href="mobile/txt__default_Hover_Visited_5db6oxNpAxh.png" />
+      <file href="mobile/txt__default_Hover_6RhHVG8Pun1.png" />
+      <file href="mobile/txt__default_Hover_Visited_6RhHVG8Pun1.png" />
+      <file href="mobile/Shape5XezL90Fe9q.png" />
+      <file href="mobile/Shape6iKdszvgAow.png" />
+      <file href="mobile/Shape6WucW48sRNY.png" />
+      <file href="mobile/txt__default_Hover_5cEZeVPHYsT.png" />
+      <file href="mobile/txt__default_Hover_Visited_5cEZeVPHYsT.png" />
+      <file href="mobile/txt__default_Hover_6datRZBpOwb.png" />
+      <file href="mobile/txt__default_Hover_Visited_6datRZBpOwb.png" />
+      <file href="mobile/Shape6SlkIgsS7Cs.png" />
+      <file href="mobile/Shape6qsiF3EZ811.png" />
+      <file href="mobile/Shape6E0cRLv0L5O.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5awZIS867RO.js" />
+      <file href="html5/data/js/5dnZtqnBA9Y.js" />
+      <file href="html5/data/js/5eX8QFkSO1h.js" />
+      <file href="html5/data/js/5iLJqtZe3as.js" />
+      <file href="html5/data/js/5onZyNauIFC.js" />
+      <file href="html5/data/js/5qDeyZIrUjZ.js" />
+      <file href="html5/data/js/5vA5OzrJmW7.js" />
+      <file href="html5/data/js/5YZUTvpzuiq.js" />
+      <file href="html5/data/js/66OD3ZqrPBS.js" />
+      <file href="html5/data/js/67DLfF1vu5S.js" />
+      <file href="html5/data/js/69JPWbhBiKQ.js" />
+      <file href="html5/data/js/6bK3jKXkrL9.js" />
+      <file href="html5/data/js/6EO5NnmpFpq.js" />
+      <file href="html5/data/js/6fFdaVr87Tk.js" />
+      <file href="html5/data/js/6FmGHl73NJR.js" />
+      <file href="html5/data/js/6irML1Zjgk7.js" />
+      <file href="html5/data/js/6N8wzTGiiy6.js" />
+      <file href="html5/data/js/6QyxmOYQd2n.js" />
+      <file href="html5/data/js/6Uv0V9hRlB3.js" />
+      <file href="html5/data/js/6Z66veJFFUh.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
